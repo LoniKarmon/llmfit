@@ -1,5 +1,33 @@
 # Changelog
 
+## [1.1.27](https://github.com/AlexsJones/llmfit/compare/v1.1.26...v1.1.27) (2026-12-16)
+
+
+### Features
+
+* **cluster:** leave out MIG and shared GPUs in Kubernetes discovery ([#1404](https://github.com/AlexsJones/llmfit/issues/1404)) ([4539878](https://github.com/AlexsJones/llmfit/commit/4539878c10fb26acde2e3fd0ed883dd1c07e4341))
+* **fit:** size memory for an agent loop with --agent-turns and --agent-turn-tokens ([#1251](https://github.com/AlexsJones/llmfit/issues/1251)) ([dc9cc6b](https://github.com/AlexsJones/llmfit/commit/dc9cc6b4a34cf28a6e8e48f81dbb854557780e11))
+* **models:** expose vision projector availability per GGUF source ([#1408](https://github.com/AlexsJones/llmfit/issues/1408)) ([7db2777](https://github.com/AlexsJones/llmfit/commit/7db2777e2bce20d3bd5d953a4ac42d7990599043))
+* **tui:** say that cluster planning counts in entire GPUs ([#1402](https://github.com/AlexsJones/llmfit/issues/1402)) ([222f581](https://github.com/AlexsJones/llmfit/commit/222f5819736ad9b96071193e16b2b65bc7c40fb8))
+* **tui:** wrap the system header to the terminal width ([#1400](https://github.com/AlexsJones/llmfit/issues/1400)) ([6b5dde2](https://github.com/AlexsJones/llmfit/commit/6b5dde2fa9f1e8fe31b6b5655e58a0f61b305377)), closes [#1379](https://github.com/AlexsJones/llmfit/issues/1379)
+
+
+### Bug Fixes
+
+* **cli:** end the classic table quietly on a closed pipe ([#1389](https://github.com/AlexsJones/llmfit/issues/1389)) ([16cb09a](https://github.com/AlexsJones/llmfit/commit/16cb09aa6fcede08e36ad1bc1bd09ffcc1c9d175))
+* **cli:** refuse --csv and --json on commands that cannot print them ([#1388](https://github.com/AlexsJones/llmfit/issues/1388)) ([c1baa5a](https://github.com/AlexsJones/llmfit/commit/c1baa5a3d17776ae63228c3fbda710e4658dd01d))
+* **fit:** do not ask for a GPU in the MoE CPU note when there is one ([#1401](https://github.com/AlexsJones/llmfit/issues/1401)) ([ada2cc9](https://github.com/AlexsJones/llmfit/commit/ada2cc925193e6ed9afeb903cdcdf9adcea0cda8))
+* **mcp:** reject unknown recommend_models filters as tool errors ([#1397](https://github.com/AlexsJones/llmfit/issues/1397)) ([7cf4577](https://github.com/AlexsJones/llmfit/commit/7cf4577f142b071a35a489be54553e1d226b3340))
+* **models:** correct Whisper Medium parameter count and F16 estimates ([#1409](https://github.com/AlexsJones/llmfit/issues/1409)) ([4f1b6ae](https://github.com/AlexsJones/llmfit/commit/4f1b6aedc903bda7033b2f30eaf351dde50cc45d))
+* **models:** keep language codes declared on Hugging Face model cards ([#1410](https://github.com/AlexsJones/llmfit/issues/1410)) ([7bee58a](https://github.com/AlexsJones/llmfit/commit/7bee58a778fd5d897d64232c5eb69b337ecd787b))
+* **models:** preserve catalog identity parameter count and release date ([#1350](https://github.com/AlexsJones/llmfit/issues/1350)) ([0a0524f](https://github.com/AlexsJones/llmfit/commit/0a0524f5eeef1126034054e4d272d035dd9f21a0))
+* **nix:** update flake inputs for the current Rust toolchain ([#1340](https://github.com/AlexsJones/llmfit/issues/1340)) ([6009653](https://github.com/AlexsJones/llmfit/commit/60096533dbc07f7688556cdb421bf39f19e094b8))
+* **plan:** leave an untied model's input embedding out of GPU-path VRAM ([#1343](https://github.com/AlexsJones/llmfit/issues/1343)) ([bb52faa](https://github.com/AlexsJones/llmfit/commit/bb52faabb8d77af8ff503715562676bb86014579)), closes [#1339](https://github.com/AlexsJones/llmfit/issues/1339)
+* **python:** locate the binary from installed package metadata ([#1386](https://github.com/AlexsJones/llmfit/issues/1386)) ([8bf9d15](https://github.com/AlexsJones/llmfit/commit/8bf9d15d8fb820e846628faf8571ddac68107ed4))
+* **scraper:** keep published checkpoints free of GGUF sources ([3144e86](https://github.com/AlexsJones/llmfit/commit/3144e86c36c59e24c4c74284c240490912baab09))
+* **tui:** advance the animation tick on elapsed time, not event bursts ([#1407](https://github.com/AlexsJones/llmfit/issues/1407)) ([9c15fac](https://github.com/AlexsJones/llmfit/commit/9c15fac7996baafdc6471a5024e7a6ffb6209d15))
+* **tui:** bench only installed Ollama tags ([#1321](https://github.com/AlexsJones/llmfit/issues/1321)) ([7a316a9](https://github.com/AlexsJones/llmfit/commit/7a316a9a56440246b1e9d384d466c2071a81b0f1))
+
 ## [1.1.26](https://github.com/AlexsJones/llmfit/compare/v1.1.25...v1.1.26) (2026-12-14)
 
 
